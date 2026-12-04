@@ -31,6 +31,7 @@ The analyses use single-cell RNA-seq data from a patient carrying biallelic germ
 - [📂 Notebooks](#-notebooks)
 - [🗂️ Repository structure](#️-repository-structure)
 - [📝 Citation](#-citation)
+- [👥 Authors](#-authors)
 
 ---
 
@@ -109,6 +110,15 @@ If you use this code or data, please cite:
   doi     = {10.1126/sciadv.abq5914}
 }
 ```
+
+---
+
+## 👥 Authors
+
+All scripts in this repository were developed by:
+
+- **Agustín Sánchez-Belmonte**
+- **Marcos Malumbres**
 
 <div align="center">
 
